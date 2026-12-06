@@ -1,0 +1,87 @@
+* {
+    font-family: "IBM Plex Mono";
+    font-weight: normal;
+    font-size: 16px;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #080808;
+    color: #59895a;
+    border: none;
+    border-radius: 0;
+}
+
+tooltip {
+    background: #373B41;
+    color: #59895a;
+    border: 1px solid #707880;
+    border-radius: 0;
+}
+
+#workspaces {
+    margin: 0 6px;
+}
+
+#workspaces button {
+    padding: 0 6px;
+    margin: 0;
+    color: #C5C8C6;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#workspaces button.focused {
+    color: #59895a;
+}
+
+#workspaces button.urgent {
+    color: #C5C8C6;
+}
+
+#workspaces button:hover {
+    background: #373B41;
+    box-shadow: none;
+}
+
+#pulseaudio,
+#language,
+#battery,
+#memory,
+#clock,
+#tray {
+    padding: 0 4px;
+    margin: 0 2px;
+}
+
+#pulseaudio {
+    color: #C5C8C6;
+}
+
+#language,
+#clock {
+    color: #59895a;
+}
+
+#pulseaudio.muted {
+    color: #707880;
+}
+
+#battery.warning {
+    color: #e3c78a;
+}
+
+#battery.critical {
+    color: #ff5454;
+}
+
+#memory {
+    color: #C5C8C6;
+}
+
+#tray {
+    margin-right: 8px;
+}
+

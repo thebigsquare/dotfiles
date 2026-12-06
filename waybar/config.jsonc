@@ -1,0 +1,75 @@
+
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 32,
+    "spacing": 4,
+    "margin": 0,
+
+    "modules-left": [
+        "sway/workspaces"
+    ],
+
+    "modules-right": [
+        "pulseaudio",
+        "sway/language",
+        "battery",
+        "memory",
+        "clock",
+        "tray"
+    ],
+
+    "sway/workspaces": {
+        "disable-scroll": false,
+        "all-outputs": true,
+        "format": "{name}",
+        "format-icons": {
+            "urgent": "",
+            "focused": "",
+            "default": ""
+        }
+    },
+
+    "pulseaudio": {
+        "format": "vol {volume}%",
+        "format-muted": "muted",
+        "format-muted-foreground": "#707880",
+        "scroll-step": 5,
+        "on-click": "pavucontrol"
+    },
+
+    "sway/language": {
+        "format": "{short}",
+        "tooltip": false
+    },
+
+    "battery": {
+        "format": "{capacity}%",
+        "format-charging": "{capacity}% charging",
+        "format-full": "{capacity}%",
+        "states": {
+            "critical": 30,
+        },
+        "interval": 5,
+        "tooltip": true
+    },
+
+    "memory": {
+        "interval": 2,
+        "format": "ram {percentage:2}%",
+        "tooltip": true
+    },
+
+    "clock": {
+        "interval": 1,
+        "format": "{:%H:%M}",
+        "format-alt": "{:%Y-%m-%d %H:%M:%S}",
+        "tooltip": false
+    },
+
+    "tray": {
+        "icon-size": 16,
+        "spacing": 16
+    }
+}
+

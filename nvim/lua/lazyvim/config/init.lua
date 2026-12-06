@@ -1,0 +1,1 @@
+news = { lazyvim = false }
